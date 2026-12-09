@@ -42,18 +42,18 @@ Total: **102,666** lines of code across **994** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 2929 · **Open PRs**: 10 · **Closed issues**: 893 · **Open issues**: 289 · **Commits**: 5779
+- **Releases**: 91 · **Merged PRs**: 2929 · **Open PRs**: 11 · **Closed issues**: 893 · **Open issues**: 289 · **Commits**: 5779
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 50 | 4 | 0 | 2 | 97 |
-| last60d | 2026-10-09 | 1 | 114 | 5 | 4 | 2 | 187 |
-| 90d | 2026-09-09 | 3 | 177 | 5 | 11 | 2 | 254 |
-| last180d | 2026-06-11 | 6 | 297 | 7 | 21 | 4 | 392 |
-| 360d | 2025-12-13 | 14 | 510 | 10 | 57 | 14 | 657 |
-| last720d | 2024-12-18 | 30 | 912 | 10 | 149 | 60 | 1329 |
+| 30d | 2026-11-09 | 1 | 47 | 5 | 0 | 2 | 97 |
+| last60d | 2026-10-10 | 1 | 113 | 6 | 4 | 2 | 187 |
+| 90d | 2026-09-10 | 3 | 176 | 6 | 11 | 2 | 254 |
+| last180d | 2026-06-12 | 6 | 295 | 8 | 21 | 4 | 392 |
+| 360d | 2025-12-14 | 14 | 510 | 11 | 57 | 14 | 657 |
+| last720d | 2024-12-19 | 30 | 909 | 11 | 149 | 60 | 1324 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:04:31Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:49:55Z._
