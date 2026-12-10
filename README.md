@@ -14,11 +14,11 @@ x install scala-cli
 
 ## Code insight
 
-Total: **102,666** lines of code across **994** files in the top 5 languages.
+Total: **102,365** lines of code across **995** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 90,732 | 3,196 | 9,786 | 904 |
+| Scala | 90,431 | 3,261 | 9,775 | 905 |
 | Css | 3,802 | 149 | 656 | 2 |
 | Tsx | 3,104 | 98 | 248 | 43 |
 | Json | 1,716 | 0 | 0 | 23 |
@@ -33,7 +33,7 @@ Total: **102,666** lines of code across **994** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.19.0` (2026-11-11)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-10
 - **Assets in release**: 24
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **102,666** lines of code across **994** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 2929 · **Open PRs**: 11 · **Closed issues**: 893 · **Open issues**: 289 · **Commits**: 5779
+- **Releases**: 91 · **Merged PRs**: 2931 · **Open PRs**: 11 · **Closed issues**: 893 · **Open issues**: 289 · **Commits**: 5809
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 47 | 5 | 0 | 2 | 97 |
-| last60d | 2026-10-10 | 1 | 113 | 6 | 4 | 2 | 187 |
-| 90d | 2026-09-10 | 3 | 176 | 6 | 11 | 2 | 254 |
-| last180d | 2026-06-12 | 6 | 295 | 8 | 21 | 4 | 392 |
-| 360d | 2025-12-14 | 14 | 510 | 11 | 57 | 14 | 657 |
-| last720d | 2024-12-19 | 30 | 909 | 11 | 149 | 60 | 1324 |
+| 30d | 2026-11-10 | 1 | 45 | 5 | 0 | 2 | 125 |
+| last60d | 2026-10-11 | 1 | 115 | 6 | 3 | 2 | 215 |
+| 90d | 2026-09-11 | 3 | 177 | 6 | 11 | 2 | 282 |
+| last180d | 2026-06-13 | 6 | 295 | 8 | 21 | 3 | 420 |
+| 360d | 2025-12-15 | 14 | 506 | 11 | 57 | 14 | 685 |
+| last720d | 2024-12-20 | 30 | 909 | 11 | 146 | 58 | 1350 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:49:55Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:56:05Z._
