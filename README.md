@@ -48,12 +48,12 @@ Total: **102,365** lines of code across **995** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 41 | 5 | 0 | 3 | 125 |
-| last60d | 2026-10-13 | 1 | 112 | 6 | 3 | 4 | 215 |
-| 90d | 2026-09-13 | 3 | 176 | 6 | 11 | 4 | 282 |
-| last180d | 2026-06-15 | 6 | 293 | 8 | 20 | 5 | 420 |
-| 360d | 2025-12-17 | 14 | 503 | 11 | 57 | 15 | 685 |
-| last720d | 2024-12-22 | 30 | 908 | 11 | 145 | 60 | 1348 |
+| 30d | 2026-11-13 | 0 | 40 | 5 | 0 | 3 | 104 |
+| last60d | 2026-10-14 | 1 | 111 | 6 | 3 | 4 | 200 |
+| 90d | 2026-09-14 | 3 | 175 | 6 | 11 | 4 | 270 |
+| last180d | 2026-06-16 | 6 | 289 | 7 | 19 | 5 | 408 |
+| 360d | 2025-12-18 | 14 | 503 | 11 | 57 | 15 | 671 |
+| last720d | 2024-12-23 | 30 | 908 | 11 | 143 | 60 | 1347 |
 
 ## Release assets
 
@@ -84,6 +84,15 @@ Total: **102,365** lines of code across **995** files in the top 5 languages.
 | [scala-cli.jar](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli.jar) | 114.9 MiB | `other` |
 | [vc_redist.x64.exe](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/vc_redist.x64.exe) | 17.9 MiB | `other` |
 
+## Distribution status
+
+Reported by **72** distros on [repology.org](https://repology.org/project/scala-cli). **9** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.19.0` | ✅ latest |
+| Nix unstable | `1.19.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scala-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +102,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:20:19Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:05:04Z._
