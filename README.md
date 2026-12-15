@@ -14,11 +14,11 @@ x install scala-cli
 
 ## Code insight
 
-Total: **102,365** lines of code across **995** files in the top 5 languages.
+Total: **102,413** lines of code across **1012** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 90,431 | 3,261 | 9,775 | 905 |
+| Scala | 90,479 | 3,264 | 9,793 | 922 |
 | Css | 3,802 | 149 | 656 | 2 |
 | Tsx | 3,104 | 98 | 248 | 43 |
 | Json | 1,716 | 0 | 0 | 23 |
@@ -33,27 +33,27 @@ Total: **102,365** lines of code across **995** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.19.0` (2026-11-11)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-15
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 647 · **Forks**: 170 · **Open issues**: 1,184 · **Contributors**: 118
+- **Stars**: 647 · **Forks**: 170 · **Open issues**: 1,185 · **Contributors**: 118
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 2931 · **Open PRs**: 12 · **Closed issues**: 893 · **Open issues**: 291 · **Commits**: 5809
+- **Releases**: 91 · **Merged PRs**: 2934 · **Open PRs**: 11 · **Closed issues**: 893 · **Open issues**: 292 · **Commits**: 5814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 38 | 6 | 0 | 3 | 104 |
-| last60d | 2026-10-15 | 1 | 108 | 7 | 3 | 4 | 200 |
-| 90d | 2026-09-15 | 3 | 171 | 7 | 11 | 4 | 270 |
-| last180d | 2026-06-17 | 6 | 286 | 8 | 19 | 5 | 408 |
-| 360d | 2025-12-19 | 14 | 501 | 12 | 56 | 15 | 671 |
-| last720d | 2024-12-24 | 30 | 908 | 12 | 143 | 60 | 1346 |
+| 30d | 2026-11-15 | 0 | 41 | 5 | 0 | 4 | 108 |
+| last60d | 2026-10-16 | 1 | 110 | 6 | 3 | 5 | 204 |
+| 90d | 2026-09-16 | 3 | 172 | 6 | 11 | 5 | 274 |
+| last180d | 2026-06-18 | 6 | 289 | 7 | 19 | 6 | 412 |
+| 360d | 2025-12-20 | 14 | 504 | 11 | 56 | 16 | 675 |
+| last720d | 2024-12-25 | 30 | 911 | 11 | 143 | 61 | 1351 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:05:56Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:42:43Z._
