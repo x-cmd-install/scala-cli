@@ -32,8 +32,8 @@ Total: **102,413** lines of code across **1012** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.19.0` (2026-11-11)
-- **Last commit**: 2026-12-15
+- **Latest**: `v1.20.0` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 24
 
 ## Popularity
@@ -42,47 +42,47 @@ Total: **102,413** lines of code across **1012** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 2934 · **Open PRs**: 11 · **Closed issues**: 893 · **Open issues**: 292 · **Commits**: 5814
+- **Releases**: 92 · **Merged PRs**: 2937 · **Open PRs**: 13 · **Closed issues**: 893 · **Open issues**: 292 · **Commits**: 5820
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 41 | 5 | 0 | 4 | 108 |
-| last60d | 2026-10-16 | 1 | 110 | 6 | 3 | 5 | 204 |
-| 90d | 2026-09-16 | 3 | 172 | 6 | 11 | 5 | 274 |
-| last180d | 2026-06-18 | 6 | 289 | 7 | 19 | 6 | 412 |
-| 360d | 2025-12-20 | 14 | 504 | 11 | 56 | 16 | 675 |
-| last720d | 2024-12-25 | 30 | 911 | 11 | 143 | 61 | 1351 |
+| 30d | 2026-11-16 | 1 | 43 | 7 | 0 | 4 | 113 |
+| last60d | 2026-10-17 | 2 | 113 | 8 | 3 | 5 | 209 |
+| 90d | 2026-09-17 | 4 | 172 | 8 | 9 | 5 | 279 |
+| last180d | 2026-06-19 | 7 | 292 | 9 | 19 | 6 | 417 |
+| 360d | 2025-12-21 | 15 | 507 | 13 | 56 | 16 | 680 |
+| last720d | 2024-12-26 | 31 | 914 | 13 | 143 | 61 | 1357 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [scala-cli](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli) | 8.0 MiB | `other` |
-| [scala-cli-aarch64-apple-darwin-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-apple-darwin-sdk.zip) | 42.7 MiB | `native/darwin/arm64` |
-| [scala-cli-aarch64-apple-darwin.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-apple-darwin.gz) | 42.6 MiB | `native/darwin/arm64` |
-| [scala-cli-aarch64-apple-darwin.pkg](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-apple-darwin.pkg) | 42.6 MiB | `native/darwin/arm64` |
-| [scala-cli-aarch64-pc-linux-static-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-pc-linux-static-sdk.zip) | 43.0 MiB | `native/linux/arm64` |
-| [scala-cli-aarch64-pc-linux.deb](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-pc-linux.deb) | 31.9 MiB | `native/linux/arm64` |
-| [scala-cli-aarch64-pc-linux.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-pc-linux.gz) | 42.8 MiB | `native/linux/arm64` |
-| [scala-cli-aarch64-pc-linux.rpm](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-pc-linux.rpm) | 42.5 MiB | `native/linux/arm64` |
-| [scala-cli-aarch64-pc-win32-jvm.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-pc-win32-jvm.zip) | 150.9 MiB | `native/win/arm64` |
-| [scala-cli-aarch64-pc-win32.msi](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-aarch64-pc-win32.msi) | 150.9 MiB | `native/win/arm64` |
-| [scala-cli-x86_64-apple-darwin-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-apple-darwin-sdk.zip) | 42.6 MiB | `native/darwin/x64` |
-| [scala-cli-x86_64-apple-darwin.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-apple-darwin.gz) | 42.5 MiB | `native/darwin/x64` |
-| [scala-cli-x86_64-apple-darwin.pkg](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-apple-darwin.pkg) | 42.5 MiB | `native/darwin/x64` |
-| [scala-cli-x86_64-pc-linux-mostly-static.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-linux-mostly-static.gz) | 43.8 MiB | `native/linux/x64` |
-| [scala-cli-x86_64-pc-linux-static-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-linux-static-sdk.zip) | 44.0 MiB | `native/linux/x64` |
-| [scala-cli-x86_64-pc-linux-static.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-linux-static.gz) | 42.8 MiB | `native/linux/x64` |
-| [scala-cli-x86_64-pc-linux.deb](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-linux.deb) | 33.2 MiB | `native/linux/x64` |
-| [scala-cli-x86_64-pc-linux.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-linux.gz) | 43.8 MiB | `native/linux/x64` |
-| [scala-cli-x86_64-pc-linux.rpm](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-linux.rpm) | 43.4 MiB | `native/linux/x64` |
-| [scala-cli-x86_64-pc-win32-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-win32-sdk.zip) | 42.2 MiB | `native/win/x64` |
-| [scala-cli-x86_64-pc-win32.msi](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-win32.msi) | 46.0 MiB | `native/win/x64` |
-| [scala-cli-x86_64-pc-win32.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli-x86_64-pc-win32.zip) | 43.4 MiB | `native/win/x64` |
-| [scala-cli.jar](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/scala-cli.jar) | 114.9 MiB | `other` |
-| [vc_redist.x64.exe](https://github.com/VirtusLab/scala-cli/releases/download/v1.19.0/vc_redist.x64.exe) | 17.9 MiB | `other` |
+| [scala-cli](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli) | 8.1 MiB | `other` |
+| [scala-cli-aarch64-apple-darwin-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-apple-darwin-sdk.zip) | 43.4 MiB | `native/darwin/arm64` |
+| [scala-cli-aarch64-apple-darwin.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-apple-darwin.gz) | 43.2 MiB | `native/darwin/arm64` |
+| [scala-cli-aarch64-apple-darwin.pkg](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-apple-darwin.pkg) | 43.2 MiB | `native/darwin/arm64` |
+| [scala-cli-aarch64-pc-linux-static-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-pc-linux-static-sdk.zip) | 43.7 MiB | `native/linux/arm64` |
+| [scala-cli-aarch64-pc-linux.deb](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-pc-linux.deb) | 32.4 MiB | `native/linux/arm64` |
+| [scala-cli-aarch64-pc-linux.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-pc-linux.gz) | 43.6 MiB | `native/linux/arm64` |
+| [scala-cli-aarch64-pc-linux.rpm](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-pc-linux.rpm) | 43.3 MiB | `native/linux/arm64` |
+| [scala-cli-aarch64-pc-win32-jvm.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-pc-win32-jvm.zip) | 157.9 MiB | `native/win/arm64` |
+| [scala-cli-aarch64-pc-win32.msi](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-aarch64-pc-win32.msi) | 157.9 MiB | `native/win/arm64` |
+| [scala-cli-x86_64-apple-darwin-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-apple-darwin-sdk.zip) | 43.2 MiB | `native/darwin/x64` |
+| [scala-cli-x86_64-apple-darwin.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-apple-darwin.gz) | 43.0 MiB | `native/darwin/x64` |
+| [scala-cli-x86_64-apple-darwin.pkg](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-apple-darwin.pkg) | 43.0 MiB | `native/darwin/x64` |
+| [scala-cli-x86_64-pc-linux-mostly-static.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-linux-mostly-static.gz) | 44.4 MiB | `native/linux/x64` |
+| [scala-cli-x86_64-pc-linux-static-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-linux-static-sdk.zip) | 44.7 MiB | `native/linux/x64` |
+| [scala-cli-x86_64-pc-linux-static.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-linux-static.gz) | 43.3 MiB | `native/linux/x64` |
+| [scala-cli-x86_64-pc-linux.deb](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-linux.deb) | 33.6 MiB | `native/linux/x64` |
+| [scala-cli-x86_64-pc-linux.gz](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-linux.gz) | 44.5 MiB | `native/linux/x64` |
+| [scala-cli-x86_64-pc-linux.rpm](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-linux.rpm) | 44.1 MiB | `native/linux/x64` |
+| [scala-cli-x86_64-pc-win32-sdk.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-win32-sdk.zip) | 42.7 MiB | `native/win/x64` |
+| [scala-cli-x86_64-pc-win32.msi](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-win32.msi) | 46.5 MiB | `native/win/x64` |
+| [scala-cli-x86_64-pc-win32.zip](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-pc-win32.zip) | 43.9 MiB | `native/win/x64` |
+| [scala-cli.jar](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli.jar) | 122.0 MiB | `other` |
+| [vc_redist.x64.exe](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/vc_redist.x64.exe) | 18.0 MiB | `other` |
 
 ## Improve this data
 
@@ -93,4 +93,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:42:43Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:14:32Z._
