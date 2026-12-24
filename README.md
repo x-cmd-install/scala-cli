@@ -33,7 +33,7 @@ Total: **102,959** lines of code across **1030** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.20.0` (2026-12-16)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 24
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **102,959** lines of code across **1030** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 2949 · **Open PRs**: 14 · **Closed issues**: 895 · **Open issues**: 290 · **Commits**: 5842
+- **Releases**: 92 · **Merged PRs**: 2950 · **Open PRs**: 13 · **Closed issues**: 895 · **Open issues**: 290 · **Commits**: 5843
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 46 | 7 | 2 | 2 | 82 |
-| last60d | 2026-10-24 | 2 | 106 | 9 | 4 | 3 | 201 |
-| 90d | 2026-09-24 | 3 | 163 | 9 | 10 | 3 | 286 |
-| last180d | 2026-06-26 | 7 | 290 | 10 | 19 | 4 | 418 |
-| 360d | 2025-12-28 | 15 | 511 | 14 | 58 | 14 | 697 |
-| last720d | 2025-01-02 | 31 | 922 | 14 | 145 | 57 | 1372 |
+| 30d | 2026-11-24 | 1 | 44 | 5 | 2 | 2 | 83 |
+| last60d | 2026-10-25 | 2 | 107 | 8 | 4 | 3 | 202 |
+| 90d | 2026-09-25 | 3 | 164 | 8 | 10 | 3 | 287 |
+| last180d | 2026-06-27 | 7 | 291 | 9 | 19 | 4 | 419 |
+| 360d | 2025-12-29 | 15 | 511 | 13 | 58 | 13 | 698 |
+| last720d | 2025-01-03 | 31 | 923 | 13 | 144 | 57 | 1373 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:54:01Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:14:12Z._
