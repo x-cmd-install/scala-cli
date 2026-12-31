@@ -42,18 +42,18 @@ Total: **102,959** lines of code across **1030** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 2950 · **Open PRs**: 19 · **Closed issues**: 895 · **Open issues**: 290 · **Commits**: 5843
+- **Releases**: 92 · **Merged PRs**: 2950 · **Open PRs**: 20 · **Closed issues**: 895 · **Open issues**: 290 · **Commits**: 5843
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 35 | 11 | 2 | 2 | 60 |
-| last60d | 2026-10-31 | 2 | 85 | 13 | 3 | 3 | 176 |
-| 90d | 2026-10-01 | 3 | 153 | 14 | 7 | 3 | 257 |
-| last180d | 2026-07-03 | 6 | 288 | 15 | 19 | 4 | 415 |
-| 360d | 2026-01-04 | 15 | 509 | 19 | 58 | 13 | 688 |
-| last720d | 2025-01-09 | 31 | 920 | 19 | 144 | 55 | 1366 |
+| 30d | 2026-12-01 | 1 | 27 | 12 | 2 | 2 | 60 |
+| last60d | 2026-11-01 | 2 | 85 | 14 | 3 | 3 | 176 |
+| 90d | 2026-10-02 | 3 | 149 | 15 | 7 | 3 | 257 |
+| last180d | 2026-07-04 | 6 | 286 | 16 | 19 | 4 | 415 |
+| 360d | 2026-01-05 | 15 | 509 | 20 | 58 | 13 | 688 |
+| last720d | 2025-01-10 | 31 | 918 | 20 | 140 | 54 | 1363 |
 
 ## Release assets
 
@@ -84,15 +84,6 @@ Total: **102,959** lines of code across **1030** files in the top 5 languages.
 | [scala-cli.jar](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli.jar) | 122.0 MiB | `other` |
 | [vc_redist.x64.exe](https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/vc_redist.x64.exe) | 18.0 MiB | `other` |
 
-## Distribution status
-
-Reported by **73** distros on [repology.org](https://repology.org/project/scala-cli). **9** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.20.0` | ✅ latest |
-| Nix unstable | `1.20.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scala-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +93,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:22:49Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:22:51Z._
