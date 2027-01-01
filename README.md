@@ -48,12 +48,12 @@ Total: **102,959** lines of code across **1030** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 27 | 12 | 2 | 2 | 60 |
-| last60d | 2026-11-01 | 2 | 85 | 14 | 3 | 3 | 176 |
-| 90d | 2026-10-02 | 3 | 149 | 15 | 7 | 3 | 257 |
-| last180d | 2026-07-04 | 6 | 286 | 16 | 19 | 4 | 415 |
-| 360d | 2026-01-05 | 15 | 509 | 20 | 58 | 13 | 688 |
-| last720d | 2025-01-10 | 31 | 918 | 20 | 140 | 54 | 1363 |
+| 30d | 2026-12-02 | 1 | 24 | 12 | 2 | 2 | 60 |
+| last60d | 2026-11-02 | 2 | 79 | 14 | 2 | 3 | 176 |
+| 90d | 2026-10-03 | 3 | 148 | 15 | 7 | 3 | 257 |
+| last180d | 2026-07-05 | 6 | 286 | 16 | 19 | 4 | 415 |
+| 360d | 2026-01-06 | 15 | 509 | 20 | 57 | 13 | 688 |
+| last720d | 2025-01-11 | 31 | 917 | 20 | 140 | 54 | 1363 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for scala-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:22:51Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:48:08Z._
